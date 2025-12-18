@@ -1,0 +1,195 @@
+{
+  "heading": "G4_Direct and Indirect Speech",
+  "topics": [
+    {
+      "heading": "Direct and Indirect Speech",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Choose the correct indirect speech:<br>Mom said, “Finish your homework.”",
+    "options": [
+      { "text": "Mom told me to finish my homework." },
+      { "text": "Mom told me finished my homework." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct indirect speech:<br>“I won the race,” he said.",
+    "options": [
+      { "text": "He said that he had won the race." },
+      { "text": "He said that I had won the race." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct indirect speech:<br>Sita said, “I am tired.”",
+    "options": [
+      { "text": "Sita said that she was tired." },
+      { "text": "Sita said that she is tired." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Choose the correct indirect speech:<br>Rohan said, “She is my friend.”",
+    "options": [
+      { "text": "Rohan said that she was his friend." },
+      { "text": "Rohan said that she was friend." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Identify the type of speech:<br>Neha said, “It is a rainy day.”",
+    "options": [
+      { "text": "Direct speech" },
+      { "text": "Indirect speech" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the type of speech:<br>He shouted that he had won the match.",
+    "options": [
+      { "text": "Direct speech" },
+      { "text": "Indirect speech" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the type of speech:<br>“I won the match!” he shouted.",
+    "options": [
+      { "text": "Direct speech" },
+      { "text": "Indirect speech" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Identify the type of speech:<br>Mom told me to finish my homework.",
+    "options": [
+      { "text": "Direct speech" },
+      { "text": "Indirect speech" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the type of speech:<br>Mom said, “Finish your homework.”",
+    "options": [
+      { "text": "Direct speech" },
+      { "text": "Indirect speech" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the type of speech:<br>Rohan said that he could run fast.",
+    "options": [
+      { "text": "Direct speech" },
+      { "text": "Indirect speech" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "The sentence: Dad said that I should be kind. This is an example of indirect speech.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Quotation marks are not used in indirect speech.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "In indirect speech, “today” is often changed to “that day.”",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Direct speech does not show the exact words spoken.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the correct indirect speech:<br>The boy said, “I lost my pencil.”",
+    "options": [
+      { "text": "The boy said that he had forgot his pencil." },
+      { "text": "The boy said that he had lost his pencil." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the correct indirect speech:<br>He said, “I cannot come today.”",
+    "options": [
+      { "text": "He said that he could not come that day." },
+      { "text": "He said that I can not come today." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct indirect speech:<br>She said, “I need help.”",
+    "options": [
+      { "text": "She said that she needed help." },
+      { "text": "She said that I need help." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Which sentence correctly uses the word “strumming”?",
+    "options": [
+      { "text": "Henry was strumming his guitar before the show." },
+      { "text": "Henry was strumming the drum with a stick." },
+      { "text": "Henry was strumming the piano keys loudly." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "What does “spotlight” mean?",
+    "options": [
+      { "text": "A bright light that shines on a performer" },
+      { "text": "A small torch used at home" },
+      { "text": "A light used only in classrooms" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which sentence is correct?",
+    "options": [
+      { "text": "Henry hid backstage to avoid doing homework." },
+      { "text": "Henry waited backstage before he went on stage to perform." },
+      { "text": "Henry bought snacks from backstage at the shop." }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
